@@ -1,3 +1,9 @@
+# 1.30.8-1
+
+- Updated nginx
+- Updated modsecurity
+- Updated OWASP CRS
+
 # 1.30.3-1
 
 - Updated nginx
